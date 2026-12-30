@@ -1,0 +1,38 @@
+[debug] [2026-12-28T10:46:24.592Z] ----------------------------------------------------------------------
+[debug] [2026-12-28T10:46:24.607Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ELI\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-12-28T10:46:24.608Z] CLI Version:   16.0.1
+[debug] [2026-12-28T10:46:24.609Z] Platform:      win32
+[debug] [2026-12-28T10:46:24.610Z] Node Version:  v24.22.0
+[debug] [2026-12-28T10:46:24.611Z] Detected Agent: unknown
+[debug] [2026-12-28T10:46:24.611Z] Time:          Mon Dec 28 2026 02:46:24 GMT-0800 (Pacific Standard Time)
+[debug] [2026-12-28T10:46:24.612Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\ELI\Desktop\arham
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-12-28T10:49:02.026Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-28T10:49:02.027Z] > authorizing via signed-in user (mudassir19924@gmail.com)
+[debug] [2026-12-28T10:49:02.067Z] Checked if tokens are valid: true, expires at: 1798457499853
+[debug] [2026-12-28T10:49:02.067Z] Checked if tokens are valid: true, expires at: 1798457499853
+[debug] [2026-12-28T10:49:02.071Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2026-12-28T10:49:02.101Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects?pageSize=100, {"headers":{},"method":"GET","signal":{}}): Error: getaddrinfo ENOTFOUND firebase.googleapis.com
+[debug] [2026-12-28T10:49:02.102Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects?pageSize=100
+[debug] [2026-12-28T10:49:02.104Z] FirebaseError: Failed to make request to https://firebase.googleapis.com/v1beta1/projects?pageSize=100
+    at RetryOperation._fn (C:\Users\ELI\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:459:31)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[error] 
+[error] Error: Failed to list Firebase projects. See firebase-debug.log for more info.
